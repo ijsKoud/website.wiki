@@ -18,7 +18,7 @@ There are 3 files you can edit (a lot more but those 3 files contain the setting
 |----------|:-------------:|------:|
 | Main Config | [/config.json](/DaanGamesDG/website/tree/main/config.json) | The main config containing all of the websites customisable settings |
 | Next.js Config | [/next.config.js](/DaanGamesDG/website/tree/main/next.config.js) | A config file mainly used for redirect links |
-| Css Colors | [/styles/index.scss](/DaanGamesDG/website/tree/main/styles/index.scss) | A file with a lot of color $ variables used for different items |
+| Css Colours | [/styles/index.scss](/DaanGamesDG/website/tree/main/styles/index.scss) | A file with a lot of colour $ variables used for different items |
 
 If you want to know what setting means what, please [click here](Config-Explanation)
 
