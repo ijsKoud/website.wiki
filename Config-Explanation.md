@@ -38,3 +38,18 @@ Here is a list of config items you can edit without breaking the website, it has
 
 
 ### Css Colours
+| Key                   | Value  | Example | Description                                                 |
+| --------------------- | ------ | ------- | ----------------------------------------------------------- |
+| $page-background      | string | #242526 | The background color (recommended to keep it a dark colour) |
+| $white                | string | #fff    | The colour every text component should have                 |
+| $grey                 | string | #b8b8b8 | The grey colour                                             |
+| $nav-background       | string | #1e1f21 | The background coulor of the navbar                         |
+| $background1          | string | #1c1d1e | Background colour of the black type button                  |
+| $background1-active   | string | #0e0e0f | Background colour of the black type button when active      |
+| $border1              | string | #424242 | Colour of the border of some components                     |
+| $button-grey          | string | #404142 | Background colour of the grey type button                   |
+| $button-grey-active   | string | #595b5e | Background colour of the grey type button when active       |
+| $button-main          | string | #3083ff | Background colour of the main type button                   |
+| $button-main-active   | string | #0f51b4 | Background colour of the main type button when active       |
+| $button-danger-active | string | #e74c3c | Background colour of the danger type button when active     |
+| $button-danger        | string | #ef3825 | Background colour of the danger type button                 |
