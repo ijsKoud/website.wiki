@@ -30,5 +30,11 @@ Here is a list of config items you can edit without breaking the website, it has
 
 
 ### Next.js Config
+| Key         | Value   | Example             | Description                                              |
+| ----------- | ------- | ------------------- | -------------------------------------------------------- |
+| source      | string  | /discord            | The path the redirect should listen to                   |
+| destination | string  | https://google.com/ | The url the redirect should lead to                      |
+| permanent   | Boolean | true                | Whether or not this redirect will always be there or not |
+
 
 ### Css Colours
