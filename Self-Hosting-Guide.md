@@ -16,17 +16,14 @@ After you forked this repo, you will need to edit the config file. There are a l
 There are 3 files you can edit (a lot more but those 3 files contain the settings):
 | Name | Location | Description |
 |----------|:-------------:|------:|
-| Main Config | [/config.json](/DaanGamesDG/website/tree/main/config.json) | The main config containing all of the websites customisable settings |
-| Next.js Config | [/next.config.js](/DaanGamesDG/website/tree/main/next.config.js) | A config file mainly used for redirect links |
-| Css Colours | [/styles/index.scss](/DaanGamesDG/website/tree/main/styles/index.scss) | A file with a lot of colour $ variables used for different items |
+| Main Config | [@website/constants](/ijsKoud/website/tree/main/packages/constants) | The package which stores all the customizable data |
+| Next.js Config | [next.config.mjs](/ijsKoud/website/tree/main/apps/web/next.config.mjs) | A config file mainly used for redirect links |
+| Styles & Colours | [tailwind.config.cjs](/ijsKoud/website/tree/main/tailwind.config.cjs) | A file with a lot of colour variables used for different items |
 
 If you want to know what setting means what, please [click here](Config-Explanation)
 
 ### Step 3: Changing the website logo
-Step 3 is optional but recommended, this is where you change the websites logo. First, get/create a logo and make sure it is a clear image. After that head over to [favicon generator](https://realfavicongenerator.net/). Upload your logo and generate the favicon files. After that, replace them with the ones in [/DaanGamesDG/website/public/favicons/](/DaanGamesDG/website/tree/main/public/favicons). Make sure to also copy the **favicon.ico** file to the [/DaanGamesDG/website/public/](/DaanGamesDG/website/tree/main/public/) directory.
-
-### Step 4: Setting up WakaTime
-The stats page shows coding stats using [WakaTime](https://wakatime.com/). What you need to do is create an account if you haven't already, download and install the plugin for the editor you are using and get the API Key. You will need this in the next step.
+Step 3 is optional but recommended, this is where you change the websites logo. First, get/create a logo and make sure it is a clear image. After that head over to [favicon generator](https://realfavicongenerator.net/). Upload your logo and generate the favicon files. After that, replace them with the ones in [/public/](/ijsKoud/website/tree/main/apps/web/public). Make sure to also copy the **favicon.ico** file to the [/public/](/ijsKoud/website/tree/main/apps/web/public) directory.
 
 ### Step 5: Hosting your website on Vercel
 We are going to host this project using [Vercel](https://vercel.com/), you can host it yourself on a VPS or local computer too however I recommend using Vercel because it is both free and it will automatically update the website when a new commit is pushed to the repo.
@@ -40,10 +37,7 @@ Once there, select the forked repository and click on "Import". After that, clic
 
 ![Environment Variable Dropdown](https://cdn.discordapp.com/attachments/711957715668434975/984348443025748038/unknown.png)
 
-Add the following value to it. Don't forget that you should replace the "YOUR_API_KEY_HERE" with the copied WakaTime Api key from the last step.
-
-![Environment Variable Value](https://cdn.discordapp.com/attachments/711957715668434975/984348703814987786/unknown.png)
-
+Add every key listed in the [.env.example](/ijsKoud/website/tree/main/.env.example) file.
 After that press "Deploy" and your website is ready to go!
 
 ### Step 6: Assigning a Domain
